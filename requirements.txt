@@ -1,0 +1,13 @@
+# Core NLP & Deep Learning
+torch>=2.0.0
+transformers>=4.36.0
+sentence-transformers>=2.2.2
+
+# Information Retrieval & Text Processing
+wikipedia>=1.4.0
+nltk>=3.8.1
+
+# Data Handling & Notebook Environment
+pandas>=2.0.0
+ipython>=8.12.0
+ipykernel>=6.25.0
