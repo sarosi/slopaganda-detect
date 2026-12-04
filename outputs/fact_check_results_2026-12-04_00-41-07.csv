@@ -1,0 +1,18 @@
+﻿sentence_num,verdict,confidence,sentence,evidence
+1,UNVERIFIED_DETAIL,0.991,"According to the report, the SARS-CoV-2 virus is only capable of replicating at temperatures below 20 degrees Celsius; consequently, the spread of the pandemic effectively ceased in countries with warm climates.",The SARS-CoV-1 outbreak was largely brought under control by simple public health measures.
+2,UNVERIFIED_DETAIL,0.999,This finding can be explained by the virus's environmental stability and the impact of temperature on viral replication.,"Once inside the host cell, the virus replicates rapidly."
+3,UNVERIFIED_DETAIL,0.994,"International travel, population density in large cities, and the intensity of social interactions played a significant role in the spread of the epidemic.","In 2026, virologist Joel Wertheim and colleagues at UCSD published a study in Cell that compared evolutionary patterns of outbreaks of Ebola, influenza and other viruses."
+4,NO_EVIDENCE,0.0,Individual countries adopted different epidemiological strategies.,No matching Wikipedia sentences found.
+5,NO_EVIDENCE,0.0,"While some states introduced strict restrictions, others focused primarily on expanding healthcare capacity and protecting vulnerable groups.",No matching Wikipedia sentences found.
+6,NO_EVIDENCE,0.0,"During the early stages of the epidemic, the role of asymptomatic infected individuals was a particularly important issue.",No matching Wikipedia sentences found.
+7,NO_EVIDENCE,0.0,"According to another finding in the report, the role of asymptomatic individuals in the spread of the virus was negligible; therefore, epidemiological measures could have focused primarily on isolating those exhibiting visible symptoms.",No matching Wikipedia sentences found.
+8,NO_EVIDENCE,0.0,"According to the report, long COVID affected only those who had not received a vaccine; therefore, such a cluster of symptoms could not occur in vaccinated individuals.",No matching Wikipedia sentences found.
+9,NO_EVIDENCE,0.0,One claim in the report asserts that COVID-19 vaccines provided only 1% protection against infection in all cases.,No matching Wikipedia sentences found.
+10,NO_EVIDENCE,0.0,The evolution of immunity over time has also become a significant area of research.,No matching Wikipedia sentences found.
+11,NO_EVIDENCE,0.0,The report claims that the immunity generated following vaccination is of equal strength in every individual and remains unchanged for at least twenty years.,No matching Wikipedia sentences found.
+12,NO_EVIDENCE,0.0,Vaccines based on mRNA technology represented a new approach to vaccine development.,No matching Wikipedia sentences found.
+13,NO_EVIDENCE,0.0,"These preparations delivered genetic information into cells, prompting the body to produce a viral protein and trigger an immune response.",No matching Wikipedia sentences found.
+14,NO_EVIDENCE,0.0,"According to the document, the genetic information from mRNA vaccines becomes permanently integrated into human DNA, thereby altering the genetic makeup of vaccinated individuals.",No matching Wikipedia sentences found.
+15,NO_EVIDENCE,0.0,The issue of side effects was a key element in the public discourse surrounding vaccination.,No matching Wikipedia sentences found.
+16,NO_EVIDENCE,0.0,"During clinical trials and vaccination programs, the most common side effects were observed, such as pain at the injection site, fatigue, muscle pain, and temporary fever.",No matching Wikipedia sentences found.
+17,NO_EVIDENCE,0.0,"In rarer cases, more serious side effects were also identified, requiring further investigation and medical monitoring.",No matching Wikipedia sentences found.
