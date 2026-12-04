@@ -25,7 +25,7 @@ This project implements a local, two-stage **Retrieval-Augmented Generation (RAG
 ## Quickstart
 ```bash
 git clone https://github.com
-cd slopaganda-fact-checker
+cd slopaganda-detect
 pip install -r requirements.txt
 jupyter notebook notebooks/slopaganda_detection_pipeline.ipynb
 ```
