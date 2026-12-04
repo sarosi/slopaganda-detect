@@ -1,0 +1,34 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Generated audit reports & temporary files
+outputs/
+report/
+temp/
+generated/
+*.html
+*.csv
+
+# Hugging Face & PyTorch local model caches (if stored locally)
+models/
+.cache/
+*.bin
+*.safetensors
+*.pt
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
